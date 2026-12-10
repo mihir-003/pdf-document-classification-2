@@ -1,0 +1,8 @@
+
+pymupdf
+pandas
+scikit-learn
+joblib
+fastapi
+uvicorn
+python-multipart

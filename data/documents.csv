@@ -1,0 +1,137 @@
+filename,text,category
+account_opening_01.pdf,"Savings Account Application
+SAMPLE DOCUMENT — FOR SOFTWARE TESTING ONLY
+Applicant Name: Aarav Sharma
+Account Type: Savings
+Application Date: 11/03/2026
+Branch: Jaipur Central
+This is fictional sample content created for testing a document classification and information extraction
+project. It is not an official financial, banking, or insurance document.
+",account_opening
+account_opening_02.pdf,"Current Account Application
+SAMPLE DOCUMENT — FOR SOFTWARE TESTING ONLY
+Applicant Name: Neha Verma
+Account Type: Current
+Application Date: 16/03/2026
+Branch: Udaipur City
+This is fictional sample content created for testing a document classification and information extraction
+project. It is not an official financial, banking, or insurance document.
+",account_opening
+account_opening_03.pdf,"Savings Account Application
+SAMPLE DOCUMENT — FOR SOFTWARE TESTING ONLY
+Applicant Name: Kabir Mehta
+Account Type: Savings
+Application Date: 21/03/2026
+Branch: Ajmer Road
+This is fictional sample content created for testing a document classification and information extraction
+project. It is not an official financial, banking, or insurance document.
+",account_opening
+account_opening_04.pdf,"Business Account Application
+SAMPLE DOCUMENT — FOR SOFTWARE TESTING ONLY
+Applicant Name: Isha Kapoor
+Account Type: Business Current
+Application Date: 01/04/2026
+Branch: Jodhpur Main
+This is fictional sample content created for testing a document classification and information extraction
+project. It is not an official financial, banking, or insurance document.
+",account_opening
+account_opening_05.pdf,"Savings Account Application
+SAMPLE DOCUMENT — FOR SOFTWARE TESTING ONLY
+Applicant Name: Rohan Patel
+Account Type: Savings
+Application Date: 08/04/2026
+Branch: Jaipur East
+This is fictional sample content created for testing a document classification and information extraction
+project. It is not an official financial, banking, or insurance document.
+",account_opening
+complaint_01.pdf,"Service Complaint
+SAMPLE DOCUMENT — FOR SOFTWARE TESTING ONLY
+Complaint ID: CMP-1042
+Customer Name: Aarav Sharma
+Complaint Date: 12/03/2026
+Issue: The customer reports repeated delays in receiving account statements and requests an immediate
+resolution.
+This is fictional sample content created for testing a document classification and information extraction
+project. It is not an official financial, banking, or insurance document.
+",complaint
+complaint_02.pdf,"Billing Complaint
+SAMPLE DOCUMENT — FOR SOFTWARE TESTING ONLY
+Complaint ID: CMP-1088
+Customer Name: Neha Verma
+Complaint Date: 18/03/2026
+Issue: The customer disputes an incorrect service fee charged to the account and requests a refund.
+This is fictional sample content created for testing a document classification and information extraction
+project. It is not an official financial, banking, or insurance document.
+",complaint
+complaint_03.pdf,"Transaction Complaint
+SAMPLE DOCUMENT — FOR SOFTWARE TESTING ONLY
+Complaint ID: CMP-1121
+Customer Name: Kabir Mehta
+Complaint Date: 22/03/2026
+Issue: The customer reports an unsuccessful online transaction for which the amount was debited.
+This is fictional sample content created for testing a document classification and information extraction
+project. It is not an official financial, banking, or insurance document.
+",complaint
+complaint_04.pdf,"Staff Conduct Complaint
+SAMPLE DOCUMENT — FOR SOFTWARE TESTING ONLY
+Complaint ID: CMP-1175
+Customer Name: Isha Kapoor
+Complaint Date: 02/04/2026
+Issue: The customer is dissatisfied with the support received at the branch and requests a review.
+This is fictional sample content created for testing a document classification and information extraction
+project. It is not an official financial, banking, or insurance document.
+",complaint
+complaint_05.pdf,"Card Complaint
+SAMPLE DOCUMENT — FOR SOFTWARE TESTING ONLY
+Complaint ID: CMP-1210
+Customer Name: Rohan Patel
+Complaint Date: 09/04/2026
+Issue: The customer reports that a replacement debit card has not arrived and requests an update.
+This is fictional sample content created for testing a document classification and information extraction
+project. It is not an official financial, banking, or insurance document.
+",complaint
+policy_01.pdf,"Insurance Policy Document
+SAMPLE DOCUMENT — FOR SOFTWARE TESTING ONLY
+Policy Number: POL-50021
+Policy Holder: Aarav Sharma
+Premium: I12,500
+Coverage: Health insurance coverage up to I5,00,000 per policy year.
+This is fictional sample content created for testing a document classification and information extraction
+project. It is not an official financial, banking, or insurance document.
+",policy
+policy_02.pdf,"Vehicle Insurance Policy
+SAMPLE DOCUMENT — FOR SOFTWARE TESTING ONLY
+Policy Number: POL-50087
+Policy Holder: Neha Verma
+Premium: I8,750
+Coverage: Private car insurance with own-damage and third-party coverage.
+This is fictional sample content created for testing a document classification and information extraction
+project. It is not an official financial, banking, or insurance document.
+",policy
+policy_03.pdf,"Life Insurance Policy
+SAMPLE DOCUMENT — FOR SOFTWARE TESTING ONLY
+Policy Number: POL-50114
+Policy Holder: Kabir Mehta
+Premium: I18,000
+Coverage: Life cover of I25,00,000 subject to policy terms and conditions.
+This is fictional sample content created for testing a document classification and information extraction
+project. It is not an official financial, banking, or insurance document.
+",policy
+policy_04.pdf,"Health Insurance Policy
+SAMPLE DOCUMENT — FOR SOFTWARE TESTING ONLY
+Policy Number: POL-50163
+Policy Holder: Isha Kapoor
+Premium: I15,200
+Coverage: Family health insurance coverage up to I10,00,000 per policy year.
+This is fictional sample content created for testing a document classification and information extraction
+project. It is not an official financial, banking, or insurance document.
+",policy
+policy_05.pdf,"Travel Insurance Policy
+SAMPLE DOCUMENT — FOR SOFTWARE TESTING ONLY
+Policy Number: POL-50202
+Policy Holder: Rohan Patel
+Premium: I2,400
+Coverage: Domestic travel medical and trip-related coverage as described in the policy.
+This is fictional sample content created for testing a document classification and information extraction
+project. It is not an official financial, banking, or insurance document.
+",policy
